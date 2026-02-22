@@ -1,0 +1,12 @@
+{
+  "sidechain": "default",
+  "wallet": "85UrBoUqUzCXKLe5jUTsTPSwwU21xqBNTDYZeTEazeZzW1NHTVJijjmVAmVvqkUnWfUh3h8U28PSiTdmeacyBepo1hj3vHF",
+  "pool-address": "0.0.0.0",
+  "pool-port": 3333,
+  "local-api": "127.0.0.1:3334",
+  "loglevel": 3,
+  "background": true,
+  "mine-on-pool": false,
+  "data-api": "/tmp/p2pool",
+  "stratum-difficulty": 100000
+}

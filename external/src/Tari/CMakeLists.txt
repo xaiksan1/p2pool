@@ -32,7 +32,7 @@ set(SOURCES
 	proto/gRPC/types.grpc.pb.cc
 )
 
-include_directories(../grpc/third_party/protobuf/src)
+include_directories(/usr/local/protobuf-25.1/include)
 include_directories(../grpc/include)
 include_directories(../grpc/third_party/abseil-cpp)
 

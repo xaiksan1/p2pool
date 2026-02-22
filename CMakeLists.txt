@@ -1,7 +1,13 @@
 cmake_minimum_required(VERSION 3.10)
 project(p2pool)
 
+# Add custom Protobuf installation path
+set(CMAKE_PREFIX_PATH "/usr/local/protobuf-25.1")
+
 include(cmake/standard.cmake)
+
+# Ensure custom Protobuf headers are found
+include_directories(/usr/local/protobuf-25.1/include)
 
 message(STATUS "Build environment:
     System processor: ${CMAKE_SYSTEM_PROCESSOR}
@@ -16,8 +22,8 @@ option(STATIC_LIBS "Link libuv and libzmq statically" OFF)
 option(WITH_RANDOMX "Include the RandomX library in the build. If this is turned off, p2pool will rely on monerod for verifying RandomX hashes" ON)
 option(WITH_LTO "Use link-time compiler optimization (if linking fails for you, run cmake with -DWITH_LTO=OFF)" ON)
 option(WITH_UPNP "Include UPnP support. If this is turned off, p2pool will not be able to configure port forwarding on UPnP-enabled routers." ON)
-option(WITH_GRPC "Include gRPC support. If this is turned off, p2pool will not be able to merge mine with Tari." ON)
-option(WITH_TLS "Include TLS support. If this is turned off, p2pool will not support Stratum TLS connections, and lack many other security features. It's recommended to keep it ON!" ON)
+option(WITH_GRPC "Include gRPC support. If this is turned off, p2pool will not be able to merge mine with Tari." OFF)
+option(WITH_TLS "Include TLS support. If this is turned off, p2pool will not support Stratum TLS connections, and lack many other security features. It's recommended to keep it ON!" OFF)
 option(WITH_INDEXED_HASHES "Save memory used for storing transaction hashes and public keys (a bit slower block verification - use it only if you compile for a very low memory system)" OFF)
 
 option(WITH_MERGE_MINING_DONATION "Merge mine donations to the author. This doesn't affect your hashrate or payouts in any way - only unused merge mining capacity will be utilised. If you merge mine yourself, your settings will take priority." ON)

@@ -1,0 +1,235 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : p2pool | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -cmake
+ - -ssl
+ - - -CMakeLists.txt
+ - -aarch64_toolchain_clang.cmake
+ - -flags.cmake
+ - -freebsd_aarch64_toolchain_clang.cmake
+ - -freebsd_x86_64_toolchain_clang.cmake
+ - -git.cmake
+ - -grpc.cmake
+ - -macos_aarch64_toolchain_clang.cmake
+ - -macos_x86_64_toolchain_clang.cmake
+ - -msvc_libs.cmake
+ - -riscv64_toolchain.cmake
+ - -riscv64_toolchain_clang.cmake
+ - -standard.cmake
+ - -windows_x86_64_toolchain_clang.cmake
+ -cppcheck
+ - -includes.txt
+ - -run.cmd
+ - -suppressions.txt
+ - -remove_external.py
+ - -run.sh
+ -docker-compose
+ - -cfg
+ - - -Dockerfile
+ - - -current_config.jinja2
+ - - -defaults
+ - - -docker-compose.jinja2
+ - - -requirements.txt
+ - - -configure.py
+ - -monero
+ - - -Dockerfile
+ - -statistics
+ - - -app
+ - - -Dockerfile
+ - -xmrig
+ - - -Dockerfile
+ - -README.md
+ - -configure
+ - -current_config
+ - -docker-compose.yml
+ -docs
+ - -html
+ - - -mini
+ - - -nano
+ - - -favicon-32x32.png
+ - - -index.html
+ - -BSD_RC_SCRIPT.MD
+ - -COMMAND_LINE.MD
+ - -CONSOLE_COMMANDS.MD
+ - -MERGE_MINING.MD
+ - -SYSTEMD.MD
+ - -TOR.MD
+ -external
+ - -src
+ - - -Tari
+ - - -common
+ - - -cppzmq
+ - - -crypto
+ - - -cryptonote
+ - - -curl
+ - - -hardforks
+ - - -libuv
+ - - -libzmq
+ - - -miniupnp
+ - - -rapidjson
+ - - -robin-hood-hashing
+ - - -grpc
+ - - -RandomX
+ -patches
+ - -boringssl
+ - - -win7.patch
+ - -protobuf
+ - - -protobuf.patch
+ -scripts
+ - -compiler_tests
+ - - -clang
+ - - -gcc
+ - - -images
+ - - -build_all.sh
+ - -release
+ - - -freebsd_aarch64
+ - - -freebsd_x64
+ - - -images
+ - - -linux_aarch64
+ - - -linux_riscv64
+ - - -linux_x64
+ - - -macos_aarch64
+ - - -macos_x64
+ - - -source
+ - - -windows_x64
+ - - -build_all.sh
+ - - -gen_sums.sh
+ - -workflows
+ - - -test-sync-check.sh
+ -src
+ - -block_cache.cpp
+ - -block_cache.h
+ - -block_template.cpp
+ - -block_template.h
+ - -common.h
+ - -console_commands.cpp
+ - -console_commands.h
+ - -crypto.cpp
+ - -crypto.h
+ - -indexed_hash.cpp
+ - -json_parsers.h
+ - -json_rpc_request.cpp
+ - -json_rpc_request.h
+ - -keccak.cpp
+ - -keccak.h
+ - -keccak_bmi.cpp
+ - -keccak_constexpr.h
+ - -log.cpp
+ - -log.h
+ - -main.cpp
+ - -memory_leak_debug.cpp
+ - -mempool.cpp
+ - -mempool.h
+ - -merge_mining_client.cpp
+ - -merge_mining_client.h
+ - -merge_mining_client_json_rpc.cpp
+ - -merge_mining_client_json_rpc.h
+ - -merge_mining_client_tari.cpp
+ - -merge_mining_client_tari.h
+ - -merkle.cpp
+ - -merkle.h
+ - -miner.cpp
+ - -miner.h
+ - -p2p_server.cpp
+ - -p2p_server.h
+ - -p2pool.cpp
+ - -p2pool.h
+ - -p2pool_api.cpp
+ - -p2pool_api.h
+ - -params.cpp
+ - -params.h
+ - -pool_block.cpp
+ - -pool_block.h
+ - -pool_block_parser.inl
+ - -pow_hash.cpp
+ - -pow_hash.h
+ - -rapidjson_wrapper.h
+ - -side_chain.cpp
+ - -side_chain.h
+ - -stratum_server.cpp
+ - -stratum_server.h
+ - -tcp_server.cpp
+ - -tcp_server.h
+ - -tls.cpp
+ - -tls.h
+ - -util.cpp
+ - -util.h
+ - -uv_util.h
+ - -wallet.cpp
+ - -wallet.h
+ - -zmq_reader.cpp
+ - -zmq_reader.h
+ -tests
+ - -cmake
+ - - -ssl
+ - - -flags.cmake
+ - - -msvc_libs.cmake
+ - - -standard.cmake
+ - -googletest
+ - -src
+ - - -block.dat
+ - - -block_template_tests.cpp
+ - - -crypto_tests.cpp
+ - - -crypto_tests.txt
+ - - -difficulty_type_tests.cpp
+ - - -hash_tests.cpp
+ - - -keccak_tests.cpp
+ - - -log_tests.cpp
+ - - -main.cpp
+ - - -merkle_tests.cpp
+ - - -pool_block_tests.cpp
+ - - -sha256_tests.cpp
+ - - -sidechain_dump.dat.xz
+ - - -sidechain_dump_mini.dat.xz
+ - - -sidechain_dump_nano.dat.xz
+ - - -test_params.conf
+ - - -tsan_sup.txt
+ - - -ubsan_sup.txt
+ - - -util_tests.cpp
+ - - -wallet_tests.cpp
+ - - -check_win7.py
+ - - -mm_server.py
+ - - -stratum_dummy.py
+ - -CMakeLists.txt
+ -build
+ - -CMakeFiles
+ - - -pkgRedirects
+ - - -3.31.6
+ - - -CMakeScratch
+ - - -p2pool.dir
+ - - -CMakeConfigureLog.yaml
+ - - -cmake.check_cache
+ - - -CMakeDirectoryInformation.cmake
+ - - -TargetDirectories.txt
+ - - -progress.marks
+ - - -Makefile2
+ - - -Makefile.cmake
+ - -external
+ - - -src
+ - -CMakeCache.txt
+ - -Makefile
+ - -cmake_install.cmake
+ - -p2pool
+ -CMakeLists.txt
+ -Dockerfile
+ -LICENSE
+ -README.md
+ -flake.lock
+ -flake.nix
+ -GEMINI.md
+ -sidechain_config.json
+ -p2pool_config.json
+ -gitingest.txt

@@ -117,11 +117,6 @@ NOINLINE void keccakf_plain(std::array<uint64_t, 25>& st)
 }
 
 keccakf_func keccakf = []() {
-#if defined(__x86_64__) || defined(_M_AMD64)
-	if (randomx::Cpu().hasBmi()) {
-		return keccakf_bmi;
-	}
-#endif
 	return keccakf_plain;
 }();
 
